@@ -27,7 +27,7 @@ function project_update_counts()
 		];
 		var refchannels = array_create(array_length(refs), e_texture_channel.DIFFUSE);
 		
-		if (app.project_render_material_maps)
+		if (app.project_render_material_maps > 0)
 		{
 			array_add(refs, model_tex_material)
 			array_add(refchannels, e_texture_channel.MATERIAL)
@@ -99,7 +99,7 @@ function project_update_counts()
 			array_add(refs, block_tex)
 			array_add(refchannels, e_texture_channel.DIFFUSE)
 			
-			if (app.project_render_material_maps)
+			if (app.project_render_material_maps > 0)
 			{
 				array_add(refs, block_tex_material)
 				array_add(refchannels, e_texture_channel.MATERIAL)
@@ -112,7 +112,7 @@ function project_update_counts()
 			array_add(refs, model_tex)
 			array_add(refchannels, e_texture_channel.DIFFUSE)
 			
-			if (app.project_render_material_maps)
+			if (app.project_render_material_maps > 0)
 			{
 				array_add(refs, model_tex_material)
 				array_add(refchannels, e_texture_channel.MATERIAL)
@@ -147,7 +147,7 @@ function project_update_counts()
 		];
 		var refchannels = array_create(array_length(refs), e_texture_channel.DIFFUSE);
 		
-		if (app.project_render_material_maps)
+		if (app.project_render_material_maps > 0)
 		{
 			array_add(refs, value[e_value.TEXTURE_MATERIAL_OBJ])
 			array_add(refchannels, e_texture_channel.MATERIAL)
@@ -178,7 +178,7 @@ function project_update_counts()
 		];
 		var refchannels = array_create(array_length(refs), e_texture_channel.DIFFUSE);
 		
-		if (app.project_render_material_maps)
+		if (app.project_render_material_maps > 0)
 		{
 			array_add(refs, env_ground_tex_material)
 			array_add(refchannels, e_texture_channel.MATERIAL)

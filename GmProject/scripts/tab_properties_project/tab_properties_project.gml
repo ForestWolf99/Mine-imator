@@ -80,7 +80,7 @@ function tab_properties_project()
 	draw_button_menu("project/pack", e_menu.LIST, dx, dy, dw, ui_large_height, packfilename, project_pack.display_name, action_project_pack, false, project_pack.block_preview_texture)
 	tab_next()
 
-	if (project_render_material_maps)
+	if (project_render_material_maps > 0)
 	{
 		var packmaterialfilename = "", packmaterialname = text_get("project/pack_none");
 		if (project_pack_material != mc_res)
